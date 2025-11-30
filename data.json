@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": "prod001",
+      "name": "Vintage Leather Bag",
+      "description": "A stylish vintage leather bag, perfect for everyday use.",
+      "price": 75.99,
+      "images": [
+        {
+          "url": "https://example.com/images/vintage_bag_front.jpg",
+          "alt_text": "Front view of the vintage leather bag"
+        },
+        {
+          "url": "https://example.com/images/vintage_bag_side.jpg",
+          "alt_text": "Side view of the vintage leather bag"
+        },
+        {
+          "url": "https://example.com/images/vintage_bag_interior.jpg",
+          "alt_text": "Interior view of the vintage leather bag"
+        }
+      ],
+      "category": "Accessories"
+    },
+    {
+      "id": "prod002",
+      "name": "Handmade Ceramic Mug",
+      "description": "Unique, handcrafted ceramic mug with a rustic finish.",
+      "price": 18.50,
+      "images": [
+        {
+          "url": "https://example.com/images/ceramic_mug_main.jpg",
+          "alt_text": "Main view of the handmade ceramic mug"
+        },
+        {
+          "url": "https://example.com/images/ceramic_mug_detail.jpg",
+          "alt_text": "Close-up detail of the ceramic mug's texture"
+        }
+      ],
+      "category": "Home Goods"
+    }
+  ],
+  "featured_products": [
+    "prod001",
+    "prod002"
+  ]
+}

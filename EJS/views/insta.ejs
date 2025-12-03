@@ -4,11 +4,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>InstaPage</title>
+    <style>
+      img{
+        width: 150px;
+        height: 150px;
+      }
+    </style>
   </head>
-  <body>
+  <body>  
   
+      <h1>Insta Page</h1>
+      <h2>this page belogs to : <%= data.name %></h2>
+      <br>
 
-    <h2>followers:</h2>
-        <h2><%= name %></h2>
+      <hr>
+      <button>followers: <%= data.followers %></button>
+      <button>following: <%= data.following %></button>
+      <button>likes: <%= data.post[1].likes %></button>
+<hr>
+      <% for (posts of data.post) {%> 
+              <img src="<%= posts.image %>">
+              <p>Likes: <%= posts.likes %></p>
+              <p>comments: <%= posts.comments %></p>
+        <%}  %>
   </body>
 </html>

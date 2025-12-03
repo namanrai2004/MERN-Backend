@@ -1,46 +1,68 @@
 {
-  "products": [
-    {
-      "id": "prod001",
-      "name": "Vintage Leather Bag",
-      "description": "A stylish vintage leather bag, perfect for everyday use.",
-      "price": 75.99,
-      "images": [
-        {
-          "url": "https://example.com/images/vintage_bag_front.jpg",
-          "alt_text": "Front view of the vintage leather bag"
-        },
-        {
-          "url": "https://example.com/images/vintage_bag_side.jpg",
-          "alt_text": "Side view of the vintage leather bag"
-        },
-        {
-          "url": "https://example.com/images/vintage_bag_interior.jpg",
-          "alt_text": "Interior view of the vintage leather bag"
-        }
-      ],
-      "category": "Accessories"
-    },
-    {
-      "id": "prod002",
-      "name": "Handmade Ceramic Mug",
-      "description": "Unique, handcrafted ceramic mug with a rustic finish.",
-      "price": 18.50,
-      "images": [
-        {
-          "url": "https://example.com/images/ceramic_mug_main.jpg",
-          "alt_text": "Main view of the handmade ceramic mug"
-        },
-        {
-          "url": "https://example.com/images/ceramic_mug_detail.jpg",
-          "alt_text": "Close-up detail of the ceramic mug's texture"
-        }
-      ],
-      "category": "Home Goods"
-    }
-  ],
-  "featured_products": [
-    "prod001",
-    "prod002"
-  ]
+  "cats": {
+    "name": "cats",
+    "followers": 37777,
+    "following": 5667,
+    "post": [
+      {
+        "image": "https://images.pexels.com/photos/20787/pexels-photo.jpg?cs=srgb&dl=pexels-kmerriman-20787.jpg&fm=jpg",
+        "likes": 3456,
+        "comments": 66
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1716467891152-1b43a96de578?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFsZSUyMGNhdHxlbnwwfHwwfHx8MA%3D%3D",
+        "likes": 3436,
+        "comments": 76
+      },
+      {
+        "image": "https://images.pexels.com/photos/104827/cat-pet-animal-domestic-104827.jpeg?cs=srgb&dl=pexels-pixabay-104827.jpg&fm=jpg",
+        "likes": 7756,
+        "comments": 26
+      }
+    ]
+  },
+  "dogs": {
+    "name": "dogs",
+    "followers": 79796,
+    "following": 6879,
+    "post": [
+      {
+        "image": "https://images.pexels.com/photos/1490908/pexels-photo-1490908.jpeg?cs=srgb&dl=pexels-svetozar-milashevich-99573-1490908.jpg&fm=jpg",
+        "likes": 3456,
+        "comments": 66
+      },
+      {
+        "image": "https://plus.unsplash.com/premium_photo-1694819488591-a43907d1c5cc?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZG9nfGVufDB8fDB8fHww",
+        "likes": 3436,
+        "comments": 76
+      },
+      {
+        "image": "https://plus.unsplash.com/premium_photo-1663127305918-a789d0f6bf21?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y3V0ZSUyMGRvZ3xlbnwwfHwwfHx8MA%3D%3D",
+        "likes": 7756,
+        "comments": 26
+      }
+    ]
+  },
+  "bird": {
+    "name": "bird",
+    "followers": 9099,
+    "following": 1234567,
+    "post": [
+      {
+        "image": "/",
+        "likes": 3456,
+        "comments": 66
+      },
+      {
+        "image": "/",
+        "likes": 3436,
+        "comments": 76
+      },
+      {
+        "image": "/",
+        "likes": 7756,
+        "comments": 26
+      }
+    ]
+  }
 }
